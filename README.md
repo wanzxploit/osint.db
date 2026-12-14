@@ -157,7 +157,7 @@ Daftar lengkap **ratusan tools OSINT** yang sudah teruji dan berfungsi untuk keb
 | [**Nexfil**](https://github.com/thewhiteh4t/nexfil) | OSINT username checker dengan 350+ situs |
 | [**Snoop**](https://github.com/snooppr/snoop) | Username reconnaissance tool |
 | [**Social Analyzer**](https://github.com/qeeqbox/social-analyzer) | Analisis profil media sosial dari username |
-| [**UserSearch**](https://usersearch.org) | Cari username di berbagai platform sekaligus |
+| [**UserSearch**](https://usersearch.com/) | Platform profesional untuk riset username, email, dan telepon dengan data publik serta premium terintegrasi. Beberapa pencarian username dapat dilakukan tanpa akun; akses penuh memerlukan akun yang disetujui (18+), dan data premium berbayar. |
 | [**UserRecon**](https://github.com/thelinuxchoice/userrecon) | Tool untuk menemukan username di social media |
 | [**User Scanner**](https://github.com/FlameOfIgnis/User-Scanner) | Scanner username di 300+ platform |
 | [**InstantUsername**](https://instantusername.com) | Cek ketersediaan username di 100+ situs |
